@@ -1,0 +1,15 @@
+
+# Visual Studio
+.vs/
+
+# .Net Build Results
+bin/
+obj/
+
+# User-specific files
+*.suo
+*.user
+
+# Angular
+node_modules/
+.angular/
