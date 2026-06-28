@@ -1,0 +1,3 @@
+cd PersonalFinance.Client
+npm install
+npm start

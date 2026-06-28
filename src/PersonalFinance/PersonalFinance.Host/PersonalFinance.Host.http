@@ -1,6 +1,0 @@
-@PersonalFinance.Host_HostAddress = http://localhost:5115
-
-GET {{PersonalFinance.Host_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
