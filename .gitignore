@@ -13,3 +13,6 @@ obj/
 # Angular
 node_modules/
 .angular/
+
+# VS Code
+.vscode/
